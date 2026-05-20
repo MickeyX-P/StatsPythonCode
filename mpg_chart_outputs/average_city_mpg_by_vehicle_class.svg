@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="370" viewBox="0 0 980 370">
+<rect width="100%" height="100%" fill="white"/>
+<text x="24.0" y="28.0" font-family="Arial, sans-serif" font-size="13" font-weight="500" text-anchor="start" fill="#5F5E5A">Average City MPG by vehicle class</text>
+<rect x="24.0" y="44.0" width="10.0" height="10.0" rx="2" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<text x="40.0" y="53.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#5F5E5A">Automatic</text>
+<rect x="129.0" y="44.0" width="10.0" height="10.0" rx="2" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="145.0" y="53.0" font-family="Arial, sans-serif" font-size="12" font-weight="400" text-anchor="start" fill="#5F5E5A">Manual</text>
+<line x1="70" y1="288.0" x2="954" y2="288.0" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="292.0" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">0 MPG</text>
+<line x1="70" y1="264.7" x2="954" y2="264.7" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="268.7" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">5 MPG</text>
+<line x1="70" y1="241.3" x2="954" y2="241.3" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="245.3" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">10 MPG</text>
+<line x1="70" y1="218.0" x2="954" y2="218.0" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="222.0" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">15 MPG</text>
+<line x1="70" y1="194.7" x2="954" y2="194.7" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="198.7" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">20 MPG</text>
+<line x1="70" y1="171.3" x2="954" y2="171.3" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="175.3" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">25 MPG</text>
+<line x1="70" y1="148.0" x2="954" y2="148.0" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="152.0" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">30 MPG</text>
+<line x1="70" y1="124.7" x2="954" y2="124.7" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="128.7" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">35 MPG</text>
+<line x1="70" y1="101.3" x2="954" y2="101.3" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="105.3" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">40 MPG</text>
+<line x1="70" y1="78.0" x2="954" y2="78.0" stroke="#ECECEA" stroke-width="1"/>
+<text x="60.0" y="82.0" font-family="Arial, sans-serif" font-size="11" font-weight="400" text-anchor="end" fill="#5F5E5A">45 MPG</text>
+<line x1="70" y1="288.0" x2="954" y2="288.0" stroke="#D8D7D4" stroke-width="1"/>
+<rect x="89.9" y="143.3" width="30.9" height="144.7" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="127.5" y="162.5" width="30.9" height="125.5" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="125.2" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Compact</text>
+<text x="125.2" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">sedan</text>
+<rect x="200.4" y="157.8" width="30.9" height="130.2" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="238.0" y="188.1" width="30.9" height="99.9" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="235.8" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Midsize</text>
+<text x="235.8" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">sedan</text>
+<rect x="310.9" y="193.3" width="30.9" height="94.7" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="348.5" y="219.4" width="30.9" height="68.6" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="346.2" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Full-size</text>
+<text x="346.2" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">sedan</text>
+<rect x="421.4" y="163.9" width="30.9" height="124.1" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="459.0" y="184.9" width="30.9" height="103.1" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="456.8" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Compact</text>
+<text x="456.8" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">SUV</text>
+<rect x="531.9" y="194.7" width="30.9" height="93.3" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="569.5" y="203.5" width="30.9" height="84.5" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="567.2" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Midsize</text>
+<text x="567.2" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">SUV</text>
+<rect x="642.4" y="201.2" width="30.9" height="86.8" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="680.0" y="204.0" width="30.9" height="84.0" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="677.8" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Pickup</text>
+<text x="677.8" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">truck</text>
+<rect x="752.9" y="189.5" width="30.9" height="98.5" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="790.5" y="180.7" width="30.9" height="107.3" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="788.2" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Minivan</text>
+<rect x="863.4" y="196.5" width="30.9" height="91.5" rx="3" fill="#85B7EB" stroke="#378ADD" stroke-width="0.6" opacity="1"/>
+<rect x="901.0" y="206.8" width="30.9" height="81.2" rx="3" fill="#5DCAA5" stroke="#1D9E75" stroke-width="0.6" opacity="1"/>
+<text x="898.8" y="311.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">Sports</text>
+<text x="898.8" y="324.0" font-family="Arial, sans-serif" font-size="10" font-weight="400" text-anchor="middle" fill="#5F5E5A">car</text>
+</svg>
